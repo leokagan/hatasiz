@@ -35,8 +35,4 @@ Fotoğraflar, çizimler, notlar ve sesler yalnızca senin cihazında durur, hiç
 
 HTML, CSS ve JavaScript ile yazıldı. Derleme adımı ve dış kütüphane yoktur.
 
-```
-python3 -m http.server --bind 127.0.0.1 8000
-```
 
-Uygulama `http://127.0.0.1:8000/`, testler `http://127.0.0.1:8000/testler/` adresinde açılır. Bir dosya değişince `sw.js` içindeki `SURUM` artırılmalıdır, yoksa kullanıcılar eski sürümde kalır.
