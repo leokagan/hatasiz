@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Pilili yaka: dolu şık baş olur, tek kırmızı pili eksik parçadır
+</title>
+<rect width="1024" height="1024" fill="#14171A"/>
+<g stroke="#14171A" stroke-width="34" stroke-linejoin="round">
+<path fill="#FFD426" d="M512 300L939 433A91 91 0 0 1 942 595Z"/>
+<path fill="#FFD426" d="M512 300L942 595A102 102 0 0 1 849 751Z"/>
+<path fill="#E23B45" d="M512 300L849 751A129 129 0 0 1 648 862Z"/>
+<path fill="#FFD426" d="M512 300L648 862A152 152 0 0 1 376 862Z"/>
+<path fill="#FFD426" d="M512 300L376 862A129 129 0 0 1 175 751Z"/>
+<path fill="#FFD426" d="M512 300L175 751A102 102 0 0 1 82 595Z"/>
+<path fill="#FFD426" d="M512 300L82 595A91 91 0 0 1 85 433Z"/>
+</g>
+<circle cx="512" cy="300" r="210" fill="#14171A"/>
+<circle cx="512" cy="300" r="176" fill="#FFD426"/>
+</svg>

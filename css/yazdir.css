@@ -1,0 +1,18 @@
+#yazdir { display: none; }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  html, body { height: auto; overflow: visible; background: #fff; color: #000; }
+  body > *:not(#yazdir) { display: none !important; }
+  #yazdir { display: block; }
+  .y-sayfa { height: 270mm; display: flex; gap: 10mm; break-after: page; overflow: hidden; }
+  .y-sayfa:last-child { break-after: auto; }
+  .y-sutun { width: 88mm; }
+  .y-soru { height: auto; padding-bottom: 6mm; break-inside: avoid; font-size: 10pt; }
+  .y-soru p { height: 6mm; }
+  .y-soru img { display: block; max-width: 100%; }
+  .y-siklar { display: flex; gap: 6mm; padding-top: 1.5mm; }
+  .y-siklar span { width: 5.5mm; height: 5.5mm; border: .3mm solid #000; border-radius: 50%; display: grid; place-items: center; font-size: 8pt; }
+  .y-anahtar { display: block; font-size: 12pt; }
+  .y-anahtar h1 { font-size: 16pt; margin-bottom: 6mm; }
+  .y-anahtar ol { columns: 5; padding-left: 8mm; line-height: 1.8; }
+}
