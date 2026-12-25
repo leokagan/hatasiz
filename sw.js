@@ -1,5 +1,5 @@
 // Dosyalardan biri değişince SURUM artırılır.
-const SURUM = 'hatasiz-6';
+const SURUM = 'hatasiz-7';
 const DOSYALAR = [
   './', 'manifest.webmanifest', 'veri/konular.json',
   'css/temel.css', 'css/ekranlar.css', 'css/cozme.css', 'css/yazdir.css',
